@@ -1,0 +1,18 @@
+.featured-dish-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.featured-dish-actions .btn {
+  flex: 1;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .featured-dish-actions {
+    flex-direction: column;
+  }
+  
+}
